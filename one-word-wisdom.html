@@ -19,8 +19,8 @@ nav: programs
         <p class="hand" style="font-size:24px;color:var(--red);line-height:1.2">no right or wrong response, only space to notice</p>
       </div>
       <ul class="gallery">
-{% for w in words %}        <li><figure class="polaroid" style="margin:0">{% if w.image and w.image != "" %}<div class="shot has-img"><img src="{{ w.image | relative_url }}" alt="Word cloud for the theme {{ w.title }}" loading="lazy"></div>{% else %}<div class="shot">Word cloud image</div>{% endif %}<figcaption class="cap">{{ w.title }}</figcaption></figure></li>
-{% endfor %}      </ul>
+{% for w in words %}{% unless w.title contains '[' %}        <li><figure class="polaroid" style="margin:0">{% if w.image and w.image != "" %}<div class="shot has-img"><img src="{{ w.image | relative_url }}" alt="Word cloud for the theme {{ w.title }}" loading="lazy"></div>{% else %}<div class="shot">Word cloud image</div>{% endif %}<figcaption class="cap">{{ w.title }}</figcaption></figure></li>
+{% endunless %}{% endfor %}      </ul>
     </section>
 
     <section class="entry" aria-labelledby="stay-h">

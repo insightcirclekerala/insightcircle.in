@@ -4,7 +4,7 @@ description: A calm, reflective space for meaningful conversations on psychosoci
 baseurl: ""
 url: "https://insightcircle.in"
 lang: en_IN
-tagline: A Reflective Space for Conversation and Shared Learning
+tagline: Reflective Space for Shared Learning
 logo: /logo.png
 title_separator: "·"
 social:
@@ -32,6 +32,8 @@ exclude:
   - README.md
 
 defaults:
+  - scope: { path: "" }
+    values: { image: /logo.png }
   - scope: { path: "admin" }
     values: { sitemap: false }
   # Search descriptions for each page (shown in Google results)
