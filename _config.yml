@@ -13,7 +13,7 @@ social:
     - https://www.instagram.com/insightcircle.in/
 
 # Google Analytics 4 Measurement ID (G-XXXXXXX). Leave empty to switch analytics off.
-ga4_id: ""
+ga4_id: "G-TFB4P0FXET"
 
 plugins:
   - jekyll-seo-tag
